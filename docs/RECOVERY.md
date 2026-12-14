@@ -11,7 +11,7 @@ compromised, or used to publish something we didn't build.
 | Certificate SHA-256 | `F1:B7:CB:C1:49:67:56:77:F5:27:83:73:75:B2:4B:82:83:E8:E9:44:EF:0B:EC:46:C1:09:92:B8:0F:32:CE:90` |
 | Valid | 2026-08-23 → 2054-01-08 |
 | Where the keystore lives | Build box, `keystore.properties` — **known weak point; moving off-box (per-release bunker-style signing) is planned** |
-| Out-of-band anchor | Signed Nostr note from Turkey's **personal** npub `npub1s3n9pc7…` |
+| Out-of-band anchor | Signed Nostr note from Turkey's **personal** npub `npub1s3n9pc7…` — **LIVE**: event `000000363ba28887283eb493063304f7e5192694f2eb8d5f4c84d3893e9f4372` (kind 1, pinned 2026-12-14, `wss://relay.nostr.build/`) |
 | Registry | Zapstore (third-party; carries Infans only) |
 
 ## Why this file exists
